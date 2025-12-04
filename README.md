@@ -3,7 +3,7 @@
 This is a simple password generator app I created using the Genratr API.  
 It allows users to generate secure passwords with options for length, symbols, and numbers.
 
----
+
 
 ## **Features**
 
@@ -12,7 +12,7 @@ It allows users to generate secure passwords with options for length, symbols, a
 - Copy generated password to clipboard  
 - Scrollable view for long passwords  
 
----
+
 
 ## **Screenshots**
 
@@ -23,7 +23,7 @@ It allows users to generate secure passwords with options for length, symbols, a
 ![da4fdae8-bf2d-460b-a3c7-8e2783db2053](https://github.com/user-attachments/assets/0e203973-453d-4adb-9ea9-6397e319603f)
 
 
----
+
 
 ## **Usage**
 
@@ -32,23 +32,17 @@ It allows users to generate secure passwords with options for length, symbols, a
 3. Click **Generate Password**  
 4. Click **Copy** to copy the password  
 
----
+
 
 ## **Notes**
 
 - Minimum password length is equal to the number of selected character types  
 - Maximum password length supported by the API is 100  
 
----
+
 
 ## **Tech Stack**
 
 - Kotlin / Jetpack Compose  
 - Android Studio  
 - Genratr API for password generation  
-
----
-
-## **License**
-
-Specify your license here (optional)
